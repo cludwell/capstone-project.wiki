@@ -66,12 +66,12 @@ So that I can easily log out to keep my information secure.
 * Users cannot repurchase anything they have already purchased
 
 
-Users –[CR]
-Musicians [CRUD]
-Albums [CRUD]
-Songs [CRUD]
-Cart [CRD]
-Wishlist [CRD]
-Purchases [CR]
+* Users –[CR]
+* Musicians [CRUD]
+* Albums [CRUD]
+* Songs [CRUD]
+* Cart [CRD]
+* Wishlist [CRD]
+* Purchases [CR]
 
 
