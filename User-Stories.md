@@ -3,7 +3,7 @@
 ## Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 * When I'm on the /signup page:
-* I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+* I would like to be able to enter my email, username, and preferred password, address, city, state, country, preferred genres on a clearly laid out form.
 * I would like the website to log me in upon successful completion of the sign-up form.
 * So that I can seamlessly access the site's functionality
 * When I enter invalid data on the sign-up form:
@@ -35,9 +35,9 @@ So that I can easily log out to keep my information secure.
 ## BandCamp
 
 ## Musician
-* As a logged in user, i want to be able to create a ‘musician’ that effectively serves as a storefront where products are albums and stores
+* As a logged in user, i want to be able to create a ‘band’ that effectively serves as a storefront where products are albums
 * Albums are the most prominent product 
-* Nested within albums are individual songs which may also be added to the cart
+* Nested within albums are individual songs, which are added one by one
 * Users cannot repurchase anything they have already purchased
 
 ## Albums
@@ -48,20 +48,19 @@ So that I can easily log out to keep my information secure.
 
 ## Viewing Music
 * As a logged in user, I want to be able to view a timeline of music that has been recently uploaded to the site
-* I can view music based on most recently update.
-* I am marketed music from my wish list.
-* I can view music based on my own interests/genres
+* I can view music based on most recently created.
+* Featured music is also marketed to me if I can't make up my mind.
+
 
 ## Updating Music
-* As a logged in user with a musician storefront, I am able to update any of the album or song info that I own/created
-* Album info and songs can be updated
-* Songs can be updated and assigned to other albums user has made by drop down
-* Tracks can be uploaded
-* Track ids on songs are nullable to assist reordering, album ordering is by track num, then createdAt time
+* As a logged in user with a band storefront, I am able to update any of the album info that I own/created
+* Album info can be updated
+* Songs can be created and further CRUD is coming soon this summer
+* Track ids are necessary for album ordering is by track num
 
 ## Add to Cart
-* Music I like can be added to cart, either by album or by song
-* Cart displays a total, (Checkout is immediate? Like on Bandcamp)
+* Music I like can be added to cart by album
+* Cart displays a total, Checkout is immediate? Like on Bandcamp.
 * Upon purchase music appears on my user details page for me to listen to
 * Users cannot repurchase anything they have already purchased
 
@@ -69,7 +68,7 @@ So that I can easily log out to keep my information secure.
 * Users –[CR]
 * Musicians [CRUD]
 * Albums [CRUD]
-* Songs [CRUD]
+* Songs [CRD]
 * Cart [CRD]
 * Wishlist [CRD]
 * Purchases [CR]
